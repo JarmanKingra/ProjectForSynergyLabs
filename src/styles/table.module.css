@@ -1,0 +1,83 @@
+/* UserList.module.css */
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #000000;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.table th {
+  background: #765353;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.btnEdit,
+.btnDelete {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btnEdit {
+  background: #212722;
+  color: white;
+  text-decoration: none;
+  width: 30px;
+}
+
+.btnDelete {
+  background: #750611;
+  color: white;
+}
+
+/* Mobile layout */
+@media (max-width: 680px) {
+  .table th {
+    display: none;
+  }
+
+  .table td {
+    display: block;
+    width: 90%;
+    border-bottom: 1px solid #eee;
+  }
+
+  .table tr {
+    margin-bottom: 1rem;
+    display: block;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0.5rem;
+  }
+
+  .table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.3rem;
+    color: #0a0909;
+  }
+
+  .actions {
+    justify-content: space-between;
+  }
+}
+

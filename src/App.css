@@ -1,0 +1,43 @@
+
+.container {
+  max-width: 11=00px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.btnPrimary {
+  padding: 0.6rem 1rem;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .title {
+    font-size: 1.3rem;
+  }
+
+  .btnPrimary {
+    width: 100%;
+  }
+}
+
